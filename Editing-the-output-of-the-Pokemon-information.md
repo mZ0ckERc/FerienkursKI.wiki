@@ -1,0 +1,1 @@
+You can edit the information about Pokemon given by the bot in the Chatbot/rasa_pokemon/actions/reqtest.py file. For the names of the JSON parameteres please refer to the pokeapi.co documentary at https://pokeapi.co/docs/v2.
